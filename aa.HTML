@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Loving Home Dog Care</title>
+<style>
+
+/* ----------------- Global ----------------- */
+body {
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f7f8fa;
+    color:#333;
+}
+
+a { text-decoration:none; color:#333; }
+
+h1, h2, h3 { margin:0 0 10px 0; }
+
+section { padding:50px 20px; }
+
+/* ----------------- Navbar ----------------- */
+header {
+    background:#4CAF7A;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    flex-wrap:wrap;
+}
+
+.logo { font-size:24px; font-weight:bold; display:flex; align-items:center; gap:10px; }
+nav a {
+    color:white;
+    margin:0 15px;
+    font-weight:bold;
+}
+.nav-btn {
+    background:white;
+    color:#4CAF7A;
+    padding:8px 15px;
+    border-radius:15px;
+}
+
+/* ----------------- Hero ----------------- */
+.hero {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:center;
+    background:#dfe6ec;
+    padding:60px 40px;
+    gap:20px;
+}
+
+.hero img { width:350px; border-radius:20px; }
+
+.hero-text h1 { font-size:36px; }
+.hero-text p { margin:15px 0; }
+
+.btn {
+    background:#4CAF7A;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+/* ----------------- Services ----------------- */
+.services-container {
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content:center;
+}
+
+.service-card {
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    width:220px;
+    box-shadow:0 0 12px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.service-card img {
+    width:100%;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+/* ----------------- Packages ----------------- */
+.packages-container {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.package-card {
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    width:220px;
+    box-shadow:0 0 12px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+/* ----------------- Contact ----------------- */
+.contact {
+    background:#dfe6ec;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.contact input, .contact textarea {
+    width:250px;
+    padding:10px;
+    margin:10px 0;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+/* ----------------- Reviews ----------------- */
+.reviews-container {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.review-card {
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    width:220px;
+    box-shadow:0 0 12px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+/* ----------------- Footer ----------------- */
+footer {
+    background:#4CAF7A;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+<div class="logo">🐶 Loving Home</div>
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Packages</a>
+<a href="#">Contact</a>
+</nav>
+<a class="nav-btn" href="#">Get in Touch</a>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+<div class="hero-text">
+<h1>Premium Dog Care Services</h1>
+<p>Providing safe and fun experiences for your dogs every day!</p>
+<button class="btn">View Packages</button>
+</div>
+<img src="https://images.unsplash.com/photo-1558788353-f76d92427f16" alt="Dog">
+</section>
+
+<!-- Services -->
+<section>
+<h2>Our Services</h2>
+<div class="services-container">
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1" alt="Heated Rooms">
+<h3>Heated Rooms</h3>
+<p>Comfortable rooms for all-weather care.</p>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d" alt="Outdoor Play">
+<h3>Outdoor Play Areas</h3>
+<p>Safe outdoor areas for dogs to enjoy.</p>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1507146426996-ef05306b995a" alt="Forest Walks">
+<h3>Forest Walks</h3>
+<p>Guided walks in nature every day.</p>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1561037404-61cd46aa615b" alt="Pet Monitoring">
+<h3>Pet Monitoring</h3>
+<p>24/7 monitoring for safety and peace of mind.</p>
+</div>
+</div>
+</section>
+
+<!-- Packages -->
+<section>
+<h2>Our Packages</h2>
+<div class="packages-container">
+<div class="package-card">
+<h3>Premium Package</h3>
+<p>✔ 4 Walks Per Day</p>
+<p>✔ Private Grass Area</p>
+<p>✔ Daily Updates & Photos</p>
+<button class="btn">View Details</button>
+</div>
+
+<div class="package-card">
+<h3>Classic Package</h3>
+<p>✔ 3 Walks Per Day</p>
+<p>✔ Indoor Play Hall</p>
+<p>✔ Grooming Session</p>
+<button class="btn">View Details</button>
+</div>
+
+<div class="package-card">
+<h3>Single Day Package</h3>
+<p>✔ 2 Walks Per Day</p>
+<p>✔ Outdoor Play Area</p>
+<p>✔ Digging Box</p>
+<button class="btn">View Details</button>
+</div>
+</div>
+</section>
+
+<!-- User Reviews -->
+<section>
+<h2>User Reviews</h2>
+<div class="reviews-container">
+<div class="review-card">
+⭐ ⭐ ⭐ ⭐ ⭐
+<p>Great service, my dog loves it!</p>
+</div>
+<div class="review-card">
+⭐ ⭐ ⭐ ⭐
+<p>Some areas could be improved, but overall happy!</p>
+</div>
+<div class="review-card">
+⭐ ⭐ ⭐ ⭐ ⭐
+<p>Friendly staff and clean environment.</p>
+</div>
+</div>
+</section>
+
+<!-- Contact -->
+<section class="contact">
+<h2>Contact Us</h2>
+<p>📞 +962 7 8226 9399</p>
+<p>📧 info@lovinghome.com</p>
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Email"><br>
+<textarea placeholder="Message"></textarea><br>
+<button class="btn">Send</button>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>© 2026 Loving Home Dog Care</p>
+</footer>
+
+</body>
+</html>
